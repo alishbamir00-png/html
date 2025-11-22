@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+</head>
+<body>
+    <caption>Tables in HTML</caption>
+        <table border="1">  
+            <thead>
+                <tr>
+                    <th rowspan ="4" >Day</th>
+                </tr>  
+                    <th colspan="3">Seminar</th>
+                <tr>    
+                    <th colspan="2">Schedule</th>
+                    <th rowspan="2">Topic</th>
+                </tr> 
+                <tr>  
+                    <th>Begin</th>
+                    <th>End</th>
+                </tr>     
+                </tr>
+                 
+            </thead>
+            <tbody>
+                <tr>
+                     <!-- DAY -->
+                    <td rowspan="2">Monday</td>
+                     <!-- BEGIN -->
+                    <td rowspan="2">8:00 a.m</td> 
+                     <!-- END  -->
+                    <td rowspan="2">5:00 p.m</td>
+                     <!-- TOPIC -->
+                    <td >Introdction to XML</td> 
+                <tr>    
+                    <td>Validity DTD and Relax NG</td>
+                </tr>                    
+                </tr>
+                <tr>
+                     <!-- DAY -->
+                    <td rowspan="3">Tuesday</td>
+                     <!-- BEGIN -->
+                    <td>8:00 a.m</td>
+                     <!-- END -->
+                    <td>11:00 a.m</td>
+                     <!-- TOPIC -->
+                    <td rowspan="2"> XPath</td>
+                <tr>
+                     <!-- BEGIN -->  
+                    <td>11:00 a.m</td>
+                     <!-- END -->
+                    <td>2:00 p.m</td> 
+                </tr> 
+                <tr> 
+                     <!-- BEGIN -->  
+                    <td>2:00 p.m</td>
+                     <!-- END --> 
+                    <td>5:00 p.m</td> 
+                    <!-- TOPIC -->
+                    <td colspan="1.5">XSL Transformation</td>
+                <tr>
+                     <!-- DAY -->
+                    <td>Wednesday</td>
+                     <!-- BEGIN -->
+                    <td>8:00 a.m</td>
+                     <!--END -->
+                    <td>12:00 p.m</td>
+                     <!-- TOPIC -->
+                    <td>XSL formatting Objects</td>  
+                </tr>                                                              
+            </tbody>
+             
+                
+          
+
+        
+
+        </table>
+    
+</body>
+</html>
